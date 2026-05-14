@@ -1,0 +1,44 @@
+# Carpetas generadas por Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Archivos de proyecto de IDEs
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+
+# Cachés
+.vs/
+.gradle/
+.idea/
+*.DotSettings.user
+
+# Archivos generados
+sysinfo.txt
+*.apk
+*.aab
+*.app
+*.unitypackage
+crashlytics-build.properties
+
+# Addressables (opcional)
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db   
